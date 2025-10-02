@@ -1,0 +1,17 @@
+**/__pycache__
+runs
+configs
+notebooks
+open_source_data
+data
+catboost_info
+/.idea/
+/build/
+/cheb_EN.egg-info/
+/en_pipeline.build/
+/en_pipeline.dist/
+/en_pipeline.onefile-build/
+/venv/
+/.gitattributes
+/en_pipeline.exe
+/en_pipeline.spec
